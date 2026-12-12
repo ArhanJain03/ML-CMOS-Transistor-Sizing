@@ -1,4 +1,3 @@
-# Ml-CMOS-Transistor-Sizing
 # ML-Assisted Transistor Sizing & Power-Delay Optimization for CMOS NAND and NOR Gates
 
 Automated, closed-loop Electronic Design Automation (EDA) workflow that couples **Ngspice** (180 nm Level-1 SPICE) with **Gaussian Process Bayesian Optimization** (`scikit-learn`) to discover symmetric, low-power transistor channel widths ($W_p, W_n$) for 2-input CMOS NAND and NOR gates in just **23 SPICE evaluations per gate**.
