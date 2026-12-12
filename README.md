@@ -54,6 +54,13 @@ ml-cmos-transistor-sizing/
 │   └── ml_nor_optimization_results.png # CMOS NOR convergence & delay-mismatch plot
 └── docs/
     └── Team_PhaseI_CMOS_Sizing_Report.pdf
+```
+
+
+### Optimization Convergence Plots
 
 ![CMOS NAND Optimization](ml_nand_optimization_results.png)
 ![CMOS NOR Optimization](ml_nor_optimization_results.png)
+
+
+
